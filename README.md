@@ -2,10 +2,6 @@
 
 `Coaching Institute Management System` is a ready-to-run student project generated from the `management` template. It includes frontend, backend, database, Docker setup, Swagger API docs, demo login, seed data, screenshots, viva questions, project report content, and presentation material.
 
-Project Category: `Web Application`.
-
-This project can be used as a minor project or upgraded into a final-year major/enterprise project with custom modules, new UI, advanced reports, role permissions, payment/export modules, and complete college submission documentation.
-
 ## Features
 
 - React + Tailwind frontend with protected dashboard
